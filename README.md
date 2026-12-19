@@ -17,6 +17,10 @@ Favorite mathematician:
 </p>
 
 <p>
+elliptic curves
+</p>
+
+<p>
 Nvidia Tesla T4 &rarr; 16 GB GDDR6, Turing, compute capability 7.5, FP16 inference GPU
 </p>
 </td>
