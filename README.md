@@ -18,11 +18,8 @@ Favorite mathematician:
 
 <p>
 elliptic curves
-</p>,
-
-<p>
-increasing luck surface area
 </p>
+
 
 </td>
 <td width="50%" align="center">
