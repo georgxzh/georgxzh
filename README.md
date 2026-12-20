@@ -7,7 +7,7 @@
 </p>
 
 <p>
-I love working on inference (&rarr; KV cache) and AI safety
+I love working on inference, ai safety and cryptography
 </p>
 
 <p>
@@ -18,6 +18,10 @@ Favorite mathematician:
 
 <p>
 elliptic curves
+</p>,
+
+<p>
+increasing luck surface area
 </p>
 
 </td>
