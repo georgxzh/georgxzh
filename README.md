@@ -7,7 +7,8 @@
 </p>
 
 <p>
-I love working on inference, ai safety and cryptography
+Currently a quant research intern at <href="https://tisc.co/">tisc</a>
+Other cool stuff I love working on: inference, ai safety and cryptography
 </p>
 
 <p>
