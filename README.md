@@ -8,7 +8,7 @@
 
 <p>
   Currently a quant research intern at
-  <a href="https://tisc.co/" target="_blank">TISC</a>
+  <a href="https://tisc.co/" target="_blank">tisc</a>
 </p>
 
 <p>
