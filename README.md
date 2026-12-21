@@ -7,7 +7,11 @@
 </p>
 
 <p>
-Currently a quant research intern at <href="https://tisc.co/">tisc</a>
+  Currently a quant research intern at
+  <a href="https://tisc.co/" target="_blank">TISC</a>
+</p>
+
+<p>
 Other cool stuff I love working on: inference, ai safety and cryptography
 </p>
 
