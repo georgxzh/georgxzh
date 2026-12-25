@@ -12,7 +12,8 @@
 </p>
 
 <p>
-Other cool stuff I love working on: inference, ai safety and cryptography (elliptic curves)
+  In my free time, I do independent research on moonshots in deep learning
+  (<a href="https://100yrslab.com">100yrslab.com</a>)
 </p>
 
 <p>
