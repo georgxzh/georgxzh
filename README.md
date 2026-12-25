@@ -17,6 +17,10 @@
 </p>
 
 <p>
+  previously worked on ai safety and cryptography (elliptic curves)
+</p>
+
+<p>
 Favorite mathematician:
 <a href="https://alpo.ge/">Alpoge</a>
   (replied to me on x in August 2026, before solving riemann in November)
