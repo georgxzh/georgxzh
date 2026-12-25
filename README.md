@@ -12,17 +12,13 @@
 </p>
 
 <p>
-Other cool stuff I love working on: inference, ai safety and cryptography
+Other cool stuff I love working on: inference, ai safety and cryptography (elliptic curves)
 </p>
 
 <p>
 Favorite mathematician:
 <a href="https://alpo.ge/">Alpoge</a>
   (replied to me on x in August 2026, before solving riemann in November)
-</p>
-
-<p>
-elliptic curves
 </p>
 
 <p>
