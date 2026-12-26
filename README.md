@@ -12,7 +12,7 @@
 </p>
 
 <p>
-  In my free time, I do independent research on moonshots in deep learning
+  In my free time, I love to do independent research on moonshots in deep learning
   (<a href="https://100yrslab.com">100yrslab.com</a>)
 </p>
 
